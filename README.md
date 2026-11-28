@@ -15,7 +15,7 @@
 <img src="assets/react-original.svg" width="50" alt="React" title="React">
 <img src="assets/typescript-original.svg" width="50" alt="TypeScript" title="TypeScript">
 <img src="assets/javascript-original.svg" width="50" alt="JavaScript" title="JavaScript">
-
+<br>
 
 <!-- Frontend & JS -->
 <img src="assets/csharp-original.svg" width="65" alt="C#" title="C#">
@@ -23,7 +23,7 @@
 <img src="assets/microsoftsqlserver-original.svg" width="65" alt="SQL Server" title="SQL Server">
 <img src="assets/oracle-original.svg" width="65" alt="Oracle" title="Oracle">
 <img src="assets/linux-original.svg" width="65" alt="Linux" title="Linux">
-
+<br>
 
 
 <!-- Data, testing & tooling -->
@@ -32,7 +32,7 @@
 <img src="assets/docker-original.svg" width="65" alt="Docker" title="Docker">
 <img src="assets/ngrok-original.svg" width="65" alt="ngrok" title="ngrok">
 <img src="assets/git-original.svg" width="65" alt="Git" title="Git">
-
+<br>
 <!-- Tooling & AI -->
 
 <img src="assets/npm-original-wordmark.svg" width="50" alt="npm" title="npm">
