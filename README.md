@@ -1,55 +1,59 @@
 <div align="center">
 
-# Hi, I'm Lucas 👋
+<table>
+<tr>
 
-**Full Stack Developer** · Córdoba, Argentina 🇦🇷
+<!-- Left -->
+<td width="55%" valign="middle">
 
-*Turning ideas into web experiences that combine functionality, design and performance.*
+## **Lucas Gimenez**
 
-6+ years building secure, scalable systems - from **architecture** to **deployment**.
+<!-- **Full Stack Developer** · Argentina 🇦🇷 -->
 
+6+ years designing, building and shipping software.
+
+Currently focused on personal projects, check them out below.
+
+**Have an idea?** Tell me about it and let's build it together.
+
+<a href="https://www.lgimenez.dev"><img src="assets/chrome.svg" width="32" alt="Website" title="lgimenez.dev"></a>&nbsp;&nbsp;
+<a href="mailto:lucasgimenez2007@gmail.com"><img src="assets/gmail.svg" width="32" alt="Email" title="Email"></a>&nbsp;&nbsp;
+<a href="https://x.com/lgimenez_dev"><img src="assets/twitter.svg" width="32" alt="X" title="@lgimenez_dev"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/lgimenez-dev/"><img src="assets/linkedin.svg" width="32" alt="LinkedIn" title="LinkedIn"></a>
+
+</td>
+
+<!-- Right -->
+<td width="45%" align="center" valign="middle">
+
+<img src="assets/vue.svg" width="50" alt="Vue.js" title="Vue.js">
+<img src="assets/react.svg" width="50" alt="React" title="React">
+<img src="assets/typescript.svg" width="50" alt="TypeScript" title="TypeScript">
+<img src="assets/javascript.svg" width="50" alt="JavaScript" title="JavaScript">
 <br>
 
-<!-- Core stack: C# / .NET -->
-<img src="assets/vuejs-original.svg" width="50" alt="Vue.js" title="Vue.js">
-<img src="assets/react-original.svg" width="50" alt="React" title="React">
-<img src="assets/typescript-original.svg" width="50" alt="TypeScript" title="TypeScript">
-<img src="assets/javascript-original.svg" width="50" alt="JavaScript" title="JavaScript">
+<img src="assets/csharp.svg" width="50" alt="C#" title="C#">
+<img src="assets/dotnet.svg" width="50" alt=".NET" title=".NET">
+<img src="assets/sqlserver.svg" width="50" alt="SQL Server" title="SQL Server">
+<img src="assets/oracle.svg" width="50" alt="Oracle" title="Oracle">
+<img src="assets/linux.svg" width="50" alt="Linux" title="Linux">
 <br>
 
-<!-- Frontend & JS -->
-<img src="assets/csharp-original.svg" width="65" alt="C#" title="C#">
-<img src="assets/dotnetcore-original.svg" width="65" alt=".NET" title=".NET">
-<img src="assets/microsoftsqlserver-original.svg" width="65" alt="SQL Server" title="SQL Server">
-<img src="assets/oracle-original.svg" width="65" alt="Oracle" title="Oracle">
-<img src="assets/linux-original.svg" width="65" alt="Linux" title="Linux">
+<img src="assets/mysql.svg" width="50" alt="MySQL" title="MySQL">
+<img src="assets/python.svg" width="50" alt="Python" title="Python">
+<img src="assets/docker.svg" width="50" alt="Docker" title="Docker">
+<img src="assets/git.svg" width="50" alt="Git" title="Git">
+<img src="assets/ngrok.svg" width="50" alt="ngrok" title="ngrok">
 <br>
 
+<img src="assets/npm.svg" width="40" alt="npm" title="npm">
+<img src="assets/claude-code.svg" width="40" alt="Claude Code" title="Claude Code">
+<img src="assets/chatgpt.svg" width="40" alt="ChatGPT" title="ChatGPT">
+<img src="assets/jest.svg" width="40" alt="Jest" title="Jest">
 
-<!-- Data, testing & tooling -->
-<img src="assets/mysql-original-wordmark.svg" width="65" alt="MySQL" title="MySQL">
-<img src="assets/mongodb-original.svg" width="65" alt="MongoDB" title="MongoDB">
-<img src="assets/docker-original.svg" width="65" alt="Docker" title="Docker">
-<img src="assets/ngrok-original.svg" width="65" alt="ngrok" title="ngrok">
-<img src="assets/git-original.svg" width="65" alt="Git" title="Git">
-<br>
-<!-- Tooling & AI -->
+</td>
 
-<img src="assets/npm-original-wordmark.svg" width="50" alt="npm" title="npm">
-<img src="assets/claudecode-original.svg" width="50" alt="Claude Code" title="Claude Code">
-<img src="assets/chatgpt.svg" width="50" alt="ChatGPT" title="ChatGPT">
-<img src="assets/jest-plain.svg" width="50" alt="Jest" title="Jest">
-
-
-<br><br>
-
-💬 **Have an idea?** Tell me about it and let's build it together.
-
-<br>
-
-[![Website](https://img.shields.io/badge/lgimenez.dev-000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lgimenez.dev)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucasgimenez2007@gmail.com)
-[![X](https://img.shields.io/badge/@lgimenez__dev-000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/lgimenez_dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lgimenez-dev/)
+</tr>
+</table>
 
 </div>
