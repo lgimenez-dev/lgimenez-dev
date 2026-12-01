@@ -5,6 +5,8 @@
 
 <!-- Left -->
 <td width="55%" valign="middle">
+<br>
+<dl><dd>
 
 ## **Lucas Gimenez**
 
@@ -21,10 +23,12 @@ Currently focused on personal projects, check them out below.
 <a href="https://x.com/lgimenez_dev"><img src="assets/twitter.svg" width="32" alt="X" title="@lgimenez_dev"></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/lgimenez-dev/"><img src="assets/linkedin.svg" width="32" alt="LinkedIn" title="LinkedIn"></a>
 
+</dd></dl>
 </td>
 
 <!-- Right -->
 <td width="45%" align="center" valign="middle">
+<br>
 
 <img src="assets/vue.svg" width="50" alt="Vue.js" title="Vue.js">
 <img src="assets/react.svg" width="50" alt="React" title="React">
@@ -50,7 +54,7 @@ Currently focused on personal projects, check them out below.
 <img src="assets/claude-code.svg" width="40" alt="Claude Code" title="Claude Code">
 <img src="assets/chatgpt.svg" width="40" alt="ChatGPT" title="ChatGPT">
 <img src="assets/jest.svg" width="40" alt="Jest" title="Jest">
-
+<br><br>
 </td>
 
 </tr>
